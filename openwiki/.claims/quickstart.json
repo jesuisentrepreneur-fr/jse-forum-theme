@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:9c0015b4a0e9960a01c728bed62c7f71efd770d3a0903bcf8b9f3699670cde3a",
+  "claims": [
+    {
+      "id": "claim_82f231f232724d8782853dc80de8af06",
+      "statement": "Le dépôt déclare un thème Discourse complet avec ses réglages de connexion et de suivi.",
+      "evidence": [
+        {
+          "resource": "repo://about.json",
+          "version": "repo-file-v1:sha256:b83cf996d4dc8584074197a866b0c31565d1ff144bf555a421b5ad01c8add985"
+        },
+        {
+          "resource": "repo://settings.yml",
+          "version": "repo-file-v1:sha256:ea6824fe238731749b83dd2b0f46942a6fa61cc3defaeb41be40568a8e59569e"
+        }
+      ]
+    },
+    {
+      "id": "claim_2ad9aa6603254c999a0eaf494bf8a17e",
+      "statement": "Le thème fournit des styles communs et mobiles via des points d’entrée différents.",
+      "evidence": [
+        {
+          "resource": "repo://common/common.scss",
+          "version": "repo-file-v1:sha256:0bc2b9535791a63f89b24a3bca2b34c1bdc75768e0c3cacbb83ab99294a18724"
+        },
+        {
+          "resource": "repo://mobile/mobile.scss",
+          "version": "repo-file-v1:sha256:8a4087afdb158a3d2f73ef276ec798f74f56e4af9e21f12f3cd53d585bb2ea4b"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T20:08:12.519Z"
+  }
+}

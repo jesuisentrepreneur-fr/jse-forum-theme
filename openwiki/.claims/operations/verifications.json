@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:b48ec356b5921165e008dd7c1b26a4977941247a20a01e62c805bb1e853836fd",
+  "claims": [
+    {
+      "id": "claim_779aea0607b34ef3959cb4940925e81c",
+      "statement": "L’adaptation des titres restaure le nœud original avant les transitions.",
+      "evidence": [
+        {
+          "resource": "repo://javascripts/discourse/api-initializers/seo-headings.gjs",
+          "version": "repo-file-v1:sha256:2d3b1cb6bb0013ecf3dcfed2ba2e9e5da38f6c0513948161e1a513c1351510e9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0f4ea84e2efc4105b9794b08187c0355",
+      "statement": "Le workflow déclaré synchronise main vers staging.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/merge-main-on-staging.yml",
+          "version": "repo-file-v1:sha256:d4f7d3fdcee1cc14a2b0885ce816958e8677eacbbc0058c9f47f224717bd185a"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-01T20:08:12.519Z"
+  }
+}
